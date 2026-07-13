@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --surface-base: #f5f5f5;
+    --surface-card: #ffffff;
+    --surface-elevated: #ebebeb;
+    --surface-border: #dcdcdc;
+    --content-primary: #121212;
+    --content-secondary: #525252;
+    --content-muted: #737373;
+
+    --brand: #171717;
+    --brand-dark: #0a0a0a;
+    --brand-light: #525252;
+    --brand-foreground: #fafafa;
+
+    --sidebar-background: 0 0% 96%;
+    --sidebar-foreground: 0 0% 10%;
+    --sidebar-primary: 0 0% 9%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 0 0% 92%;
+    --sidebar-accent-foreground: 0 0% 10%;
+    --sidebar-border: 0 0% 88%;
+    --sidebar-ring: 0 0% 9%;
+  }
+
+  .dark {
+    --surface-base: #0c0c0c;
+    --surface-card: #161616;
+    --surface-elevated: #1f1f1f;
+    --surface-border: #2a2a2a;
+    --content-primary: #f5f5f5;
+    --content-secondary: #a3a3a3;
+    --content-muted: #737373;
+
+    --brand: #f5f5f5;
+    --brand-dark: #e5e5e5;
+    --brand-light: #a3a3a3;
+    --brand-foreground: #0a0a0a;
+
+    --sidebar-background: 0 0% 5%;
+    --sidebar-foreground: 0 0% 92%;
+    --sidebar-primary: 0 0% 96%;
+    --sidebar-primary-foreground: 0 0% 9%;
+    --sidebar-accent: 0 0% 12%;
+    --sidebar-accent-foreground: 0 0% 92%;
+    --sidebar-border: 0 0% 16%;
+    --sidebar-ring: 0 0% 96%;
+  }
+
+  * {
+    @apply border-surface-border;
+  }
+
+  body {
+    @apply bg-surface-base text-content-primary antialiased;
+  }
+}
