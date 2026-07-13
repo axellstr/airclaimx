@@ -54,6 +54,7 @@ export function HeroVideo({ className }: { className?: string }) {
       muted
       playsInline
       preload="auto"
+      poster="/hero-poster.jpg"
       className={cn(
         'absolute inset-0 h-full w-full object-cover transition-opacity duration-700',
         ready ? 'opacity-100' : 'opacity-0',
