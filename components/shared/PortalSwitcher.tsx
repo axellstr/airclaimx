@@ -22,10 +22,6 @@ export function PortalSwitcher() {
   const router = useRouter()
   const { user, switchRole } = useCurrentUser()
 
-  if (process.env.NODE_ENV === 'production') {
-    return null
-  }
-
   const activePortal = pathname.startsWith('/ops') ? 'Ops portal' : 'Client portal'
   const roleLabel = user?.role === 'operator' ? 'Operator' : 'Client'
 
@@ -38,7 +34,7 @@ export function PortalSwitcher() {
           className="max-w-[10rem] border-surface-border text-content-secondary hover:text-content-primary sm:max-w-none"
         >
           <span className="truncate">
-            Dev: {roleLabel} · {activePortal}
+            {roleLabel} · {activePortal}
           </span>
           <ChevronDown className="ml-1 h-4 w-4 shrink-0" />
         </Button>
